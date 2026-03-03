@@ -44,8 +44,8 @@ export const courses: Course[] = [
     level: "Beginner Friendly",
     fee: "Contact for Pricing",
     nextDate: "Coming Soon",
-    heroImage: "/images/hero-course-1.svg",
-    cardImage: "/images/card-course-1.svg",
+    heroImage: "/images/hero-course-1.png",
+    cardImage: "/images/card-course-1.png",
     overview: [
       "Artificial Intelligence is reshaping how value is created across industries. However, the true competitive advantage lies not in generic AI literacy, but in the ability of domain experts to transform their expertise into scalable, AI-enabled solutions.",
       "This intensive 8-hour hands-on workshop empowers postgraduate participants to move from understanding AI conceptually to building and demonstrating a working AI-powered business prototype within their own field of expertise.",
@@ -140,8 +140,8 @@ export const courses: Course[] = [
     level: "Beginner Friendly",
     fee: "Contact for Pricing",
     nextDate: "Coming Soon",
-    heroImage: "/images/hero-course-2.svg",
-    cardImage: "/images/card-course-2.svg",
+    heroImage: "/images/hero-course-2.png",
+    cardImage: "/images/card-course-2.png",
     overview: [
       "The most impactful AI ventures are built by individuals with deep domain knowledge who understand real problems at their core.",
       "This 8-hour applied workshop enables participants to leverage their academic and professional mastery to design and prototype AI-powered enterprises. Through the Master Builder framework, participants will convert their expertise into scalable AI-enabled services or products.",
@@ -234,8 +234,8 @@ export const courses: Course[] = [
     level: "Beginner Friendly",
     fee: "Contact for Pricing",
     nextDate: "Coming Soon",
-    heroImage: "/images/hero-course-3.svg",
-    cardImage: "/images/card-course-3.svg",
+    heroImage: "/images/hero-course-3.png",
+    cardImage: "/images/card-course-3.png",
     overview: [
       "AI has lowered the technical barriers to building digital businesses. What differentiates successful ventures is the structured application of domain expertise combined with intelligent automation.",
       "This Venture Lab is an immersive 8-hour experience where participants build and demonstrate a working AI-powered product or service aligned with their field of expertise.",
