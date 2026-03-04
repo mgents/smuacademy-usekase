@@ -34,9 +34,9 @@ export interface Course {
 
 export const courses: Course[] = [
   {
-    slug: "zero-to-one-ai-powered-domain-builder-sprint",
-    title: "Zero to One: AI-Powered Domain Builder Sprint",
-    shortTitle: "AI-Powered Domain Builder Sprint",
+    slug: "zero-to-one-build-your-first-ai-powered-solution",
+    title: "Zero to One: Build Your First AI-Powered Solution in a Day",
+    shortTitle: "Build Your First AI-Powered Solution",
     tagline:
       "Move from concept to a live, demonstrable AI-enabled solution in one day",
     duration: "8 Hours",
@@ -49,7 +49,7 @@ export const courses: Course[] = [
     overview: [
       "Artificial Intelligence is reshaping how value is created across industries. However, the true competitive advantage lies not in generic AI literacy, but in the ability of domain experts to transform their expertise into scalable, AI-enabled solutions.",
       "This intensive 8-hour hands-on workshop empowers postgraduate participants to move from understanding AI conceptually to building and demonstrating a working AI-powered business prototype within their own field of expertise.",
-      "Using a structured Domain Builder methodology, participants will identify a high-value opportunity in their domain, design an AI-enabled solution, and build a functional prototype using no-code and low-code tools.",
+      "Using a structured build methodology, participants will identify a high-value opportunity in their domain, design an AI-enabled solution, and build a functional prototype using no-code and low-code tools.",
       "By the end of the session, participants will have moved from zero to one — from concept to a live, demonstrable AI-enabled solution.",
     ],
     learningObjectives: [
@@ -130,97 +130,97 @@ export const courses: Course[] = [
     ],
   },
   {
-    slug: "master-your-domain-with-ai",
-    title: "Master Your Domain with AI: From Expertise to Enterprise",
-    shortTitle: "From Expertise to Enterprise",
+    slug: "work-smarter-with-ai",
+    title: "Work Smarter with AI: Automate Your Tasks, Pitch Your Solution",
+    shortTitle: "Work Smarter with AI",
     tagline:
-      "Leverage your academic and professional mastery to design and prototype AI-powered enterprises",
-    duration: "8 Hours",
-    format: "In-Person Workshop",
+      "Identify the repetitive tasks holding you back, build an AI-powered solution, and make the case for change",
+    duration: "4 Weeks",
+    format: "4-Week Programme",
     level: "Beginner Friendly",
     fee: "Contact for Pricing",
     nextDate: "Coming Soon",
     heroImage: "/images/hero-course-2.png",
     cardImage: "/images/card-course-2.png",
     overview: [
-      "The most impactful AI ventures are built by individuals with deep domain knowledge who understand real problems at their core.",
-      "This 8-hour applied workshop enables participants to leverage their academic and professional mastery to design and prototype AI-powered enterprises. Through the Master Builder framework, participants will convert their expertise into scalable AI-enabled services or products.",
-      "The programme combines entrepreneurial thinking with structured AI execution, guiding participants from opportunity identification to live prototype demonstration within a single day.",
+      "Most professionals spend a significant part of their day on tasks that are repetitive, manual, or could be handed off to an intelligent system — and most don't know where to start.",
+      "This 4-week programme is built for people with a real problem at work. Over four guided weekly sessions, participants will identify which of their tasks are ripe for AI automation, design a solution, build it using no-code tools, and learn to present the efficiency gains to their team or management.",
+      "The focus is not on building a startup. It's on solving something concrete: a workflow that takes too long, a series of tasks that pile up, a handoff process that keeps breaking down.",
+      "By the end of the programme, participants will have a working AI-powered automation and a clear, confident way to pitch it internally.",
     ],
     learningObjectives: [
-      "Extract monetisable value from domain expertise",
-      "Architect AI-enabled services and product concepts",
-      "Design automation-first business models",
-      "Build AI-powered micro-solutions without coding",
-      "Define monetisation and go-to-market pathways",
-      "Prepare solutions for secure scaling",
+      "Identify repetitive or multi-step tasks in your work that are candidates for AI automation",
+      "Map your workflow bottlenecks and prioritise which to tackle first",
+      "Design a structured automation using AI tools — without writing code",
+      "Build a working AI-powered solution using no-code and low-code platforms",
+      "Measure and articulate efficiency gains in terms your organisation understands",
+      "Present and pitch your AI solution to stakeholders to secure buy-in",
     ],
     outlineLabel: "Programme Structure",
     modules: [
       {
-        title: "Part 1: The Master Builder Mindset",
+        title: "Week 1: Problem Discovery",
         items: [
-          "Domain leverage vs technical leverage",
-          "AI as a productivity multiplier",
-          "Opportunity framing",
+          "Mapping your repetitive tasks and manual workflows",
+          "Identifying your best automation candidate",
+          "Understanding what AI can and cannot automate",
         ],
       },
       {
-        title: "Part 2: Designing the AI Enterprise",
+        title: "Week 2: Designing Your Solution",
         items: [
-          "Structuring knowledge for AI integration",
-          "Designing AI-enhanced workflows",
-          "Service blueprinting",
+          "Workflow architecture and automation logic",
+          "Selecting the right AI tools for your problem",
+          "Designing the end-to-end solution flow",
         ],
       },
       {
-        title: "Part 3: Building the Venture Prototype",
+        title: "Week 3: Building Your Solution",
         items: [
-          "No-code AI application build",
-          "Workflow automation",
-          "Basic backend logic and monetisation preparation",
+          "Hands-on build using no-code AI platforms",
+          "Testing, iterating, and refining",
+          "Connecting your automation to real work inputs and outputs",
         ],
       },
       {
-        title: "Part 4: Launch & Showcase",
+        title: "Week 4: Pitching for Buy-In",
         items: [
-          "Compliance awareness",
-          "Security fundamentals",
-          "Scaling roadmap",
-          "Live demonstrations",
+          "Measuring and communicating efficiency gains",
+          "Building the business case for your solution",
+          "Live demo and stakeholder Q&A practice",
         ],
       },
     ],
-    audienceLabel: "Target Audience",
+    audienceLabel: "Who Should Attend",
     audience: [
+      {
+        title: "Working Professionals",
+        description:
+          "Anyone with repetitive workflows or manual processes they want to automate and improve.",
+        icon: "Briefcase",
+      },
+      {
+        title: "Team Leads & Managers",
+        description:
+          "People looking to drive efficiency improvements in their teams without a technical background.",
+        icon: "Users",
+      },
       {
         title: "MBA & Postgraduate Students",
         description:
-          "Bridge academic mastery with real-world AI-enabled entrepreneurship.",
+          "Students who want practical, workplace-ready AI skills they can apply immediately.",
         icon: "GraduationCap",
       },
       {
-        title: "Functional Specialists",
+        title: "Operations & Admin Professionals",
         description:
-          "Apply your specialised knowledge to design AI-enhanced services.",
+          "Staff managing high-volume or process-heavy tasks ready to explore smarter ways of working.",
         icon: "Target",
-      },
-      {
-        title: "Emerging Entrepreneurs",
-        description:
-          "Turn your domain insights into scalable AI-powered business ventures.",
-        icon: "Rocket",
-      },
-      {
-        title: "Transitioning Professionals",
-        description:
-          "Move into AI-enabled roles with confidence and practical skills.",
-        icon: "TrendingUp",
       },
     ],
     prerequisites: [
       "No coding experience required.",
-      "Participants should bring a domain area of interest or expertise.",
+      "Participants should come with a real task or workflow problem from their own work context.",
     ],
   },
   {
@@ -228,9 +228,9 @@ export const courses: Course[] = [
     title: "Build, Launch, Scale: AI Venture Lab for Domain Experts",
     shortTitle: "AI Venture Lab",
     tagline:
-      "An immersive lab experience where you build and demonstrate a working AI-powered product or service",
-    duration: "8 Hours",
-    format: "Immersive Lab",
+      "A 13-week guided programme where you build, refine, and launch a working AI-powered product or service",
+    duration: "13 Weeks",
+    format: "Structured Programme",
     level: "Beginner Friendly",
     fee: "Contact for Pricing",
     nextDate: "Coming Soon",
@@ -238,48 +238,59 @@ export const courses: Course[] = [
     cardImage: "/images/card-course-3.png",
     overview: [
       "AI has lowered the technical barriers to building digital businesses. What differentiates successful ventures is the structured application of domain expertise combined with intelligent automation.",
-      "This Venture Lab is an immersive 8-hour experience where participants build and demonstrate a working AI-powered product or service aligned with their field of expertise.",
-      "Participants will design AI agents, automate workflows, integrate simple backend logic, and prepare their prototype for monetisation and scaling — all within a guided, applied lab environment.",
+      "This 13-week Venture Lab is a cohort-based programme where participants build and progressively refine a working AI-powered product or service aligned with their field of expertise.",
+      "Each week builds on the last — from opportunity discovery and solution design, through iterative build sprints, to business integration and a final live demo. Participants benefit from guided sessions, peer review, and expert feedback throughout.",
+      "By the end of the programme, participants will have a launch-ready AI-enabled venture prototype and a clear roadmap for scaling it.",
     ],
     learningObjectives: [
-      "A structured AI venture creation framework",
-      "A live, demonstrable AI prototype",
-      "Understanding of AI-enabled business architecture",
-      "Awareness of governance and security considerations",
-      "Confidence to independently launch AI-enabled initiatives",
+      "A structured AI venture creation framework applicable beyond the programme",
+      "A live, demonstrable AI-powered product or service prototype",
+      "Practical understanding of AI-enabled business architecture and automation",
+      "Awareness of governance, security, and compliance considerations",
+      "A go-to-market and scaling roadmap for their venture",
+      "Confidence to independently launch and iterate on AI-enabled initiatives",
     ],
-    outlineLabel: "Programme Flow",
+    outlineLabel: "13-Week Programme Structure",
     modules: [
       {
-        title: "Phase 1: Opportunity Design",
+        title: "Weeks 1–3: Foundation & Opportunity Identification",
         items: [
-          "Pain point identification",
-          "AI opportunity mapping",
-          "Rapid validation",
+          "AI landscape and domain expertise assessment",
+          "Identifying and framing your venture opportunity",
+          "Rapid validation and early market testing",
         ],
       },
       {
-        title: "Phase 2: AI Build Sprint",
+        title: "Weeks 4–6: Solution Design",
         items: [
-          "Creating AI agents",
-          "Designing automation workflows",
-          "Connecting services and data",
+          "Designing AI-enabled workflows and service blueprints",
+          "Prototyping concepts and gathering early feedback",
+          "Architecture review and design iteration",
         ],
       },
       {
-        title: "Phase 3: Business Integration",
+        title: "Weeks 7–10: Build Sprint",
         items: [
-          "Monetisation readiness",
-          "Payment gateway preparation principles",
-          "Risk and governance fundamentals",
+          "No-code AI application build begins",
+          "Workflow automation and backend logic integration",
+          "Connecting services, data, and user-facing interfaces",
+          "Refinement sprint based on peer and facilitator feedback",
         ],
       },
       {
-        title: "Phase 4: Demo & Scaling Roadmap",
+        title: "Weeks 11–12: Business Integration & Scaling",
         items: [
-          "Live showcase",
-          "Feedback loop",
-          "Scaling pathway definition",
+          "Monetisation strategy and go-to-market planning",
+          "Governance, security, and compliance fundamentals",
+          "Preparing for launch and investor-style presentation",
+        ],
+      },
+      {
+        title: "Week 13: Demo Day & Scaling Roadmap",
+        items: [
+          "Final live showcase and pitch",
+          "Structured feedback and peer review",
+          "Scaling pathway definition and next steps",
         ],
       },
     ],

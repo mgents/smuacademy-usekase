@@ -31,9 +31,9 @@ const valuePillars = [
   },
   {
     icon: Rocket,
-    title: "8-Hour Intensive Format",
+    title: "Flexible Programme Formats",
     description:
-      "Go from zero to one in a single day. Structured, guided, and hands-on from start to finish.",
+      "From single-day workshops to 13-week structured programmes — choose the depth and pace that fits your goals.",
   },
 ];
 
@@ -78,9 +78,8 @@ export default function HomePage() {
             </h1>
 
             <p className="mt-6 text-lg text-slate-300 sm:text-xl">
-              Intensive hands-on workshops that empower domain experts to build,
-              launch, and scale AI-enabled solutions — no coding experience
-              required.
+              Hands-on programmes that empower domain experts to build, launch,
+              and scale AI-enabled solutions — no coding experience required.
             </p>
 
             <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
@@ -127,8 +126,8 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <SectionHeading
-              title="Our Workshops"
-              subtitle="Choose the workshop that best fits your journey — from opportunity mapping to venture launch"
+              title="Our Programmes"
+              subtitle="Choose the programme that best fits your journey — from a one-day sprint to a 13-week venture lab"
               align="center"
             />
           </ScrollReveal>
